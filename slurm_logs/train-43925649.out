@@ -1,0 +1,10 @@
+epoch=1 train_loss=1.075255 train_accuracy=0.580362 val_loss=0.913791 val_accuracy=0.633370
+epoch=2 train_loss=0.915965 train_accuracy=0.632611 val_loss=0.880413 val_accuracy=0.633919
+TRAINING_SUCCESS=true
+NUM_CLASSES=5
+NUM_SAMPLES=9114
+METRICS_FILE=outputs/train_metrics.txt
+MODEL_FILE=outputs/model.pt
+FINAL_TRAIN_LOSS=0.915965
+FINAL_VAL_LOSS=0.880413
+RESULTS_FILE=/gpfs/projects/dsci410_510/Lab6/results/mminko.txt
